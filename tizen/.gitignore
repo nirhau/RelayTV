@@ -1,0 +1,6 @@
+.buildResult/
+.project
+.tproject
+.settings/
+*.wgt
+*.p12

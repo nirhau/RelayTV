@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RelayTV | בדיקת ניגון</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="$WEBAPIS/webapis/webapis.js"></script>
+  <script defer src="player.js"></script>
+</head>
+<body>
+  <main>
+    <p class="brand" dir="ltr">RELAY TV / PLAYBACK LAB</p>
+    <h1>בדיקת ניגון בטלוויזיה</h1>
+    <p id="engine"></p>
+    <div class="layout">
+      <div class="screen">
+        <object id="av" type="application/avplayer" hidden aria-hidden="true"></object>
+        <video id="video" playsinline hidden aria-label="וידאו לבדיקה"></video>
+      </div>
+      <section aria-label="שליטה בניגון">
+        <button id="play" type="button">נגן סרטון בדיקה</button>
+        <button id="stop" type="button">עצור ניגון</button>
+        <p id="status" role="status" aria-live="polite">מוכן לבדיקה</p>
+        <p class="hint">למעלה / למטה לבחירה · OK להפעלה · חזרה לעצירה</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
